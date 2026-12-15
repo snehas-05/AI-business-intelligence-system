@@ -51,7 +51,7 @@ Rather than only displaying charts, the system **analyzes historical business da
 
 The project starts with a single business domain (**retail**) so that datasets, schema and demonstration remain coherent.
 
-> **Project status:** This repository is under active development. The modules below describe the intended scope; see the [Roadmap](#roadmap) for current progress.
+> **Project status:** This repository is under active development. The modules below describe the intended scope.
 
 ---
 
@@ -341,21 +341,6 @@ npm run dev
 The API documentation will be available at `http://localhost:8000/docs` (FastAPI's interactive Swagger UI).
 
 ---
-
-## Roadmap
-
-| Phase | Timeline | Milestones | Status |
-|---|---|---|---|
-| **1. Research & data preparation** | Weeks 1–3 | Finalize problem statement, select datasets, inspect data quality, design MySQL schema, define evaluation metrics | ⬜ |
-| **2. Analytics & database** | Weeks 4–6 | Ingestion, cleaning, SQL queries, KPI calculations, authentication, initial dashboard | ⬜ |
-| **3. Core ML models** | Weeks 7–10 | Forecasting, customer segmentation and product association models; baseline comparison | ⬜ |
-| **4. Inventory intelligence** | Weeks 11–14 | Stock coverage, reorder suggestions, unusual-sales detection, traceable recommendations | ⬜ |
-| **5. Integration & testing** | Weeks 15–18 | Connect modules, test APIs, validate database operations, check model performance | ⬜ |
-| **6. Final delivery** | Weeks 19–22 | Deployment, documentation, evaluation report, viva presentation and demo | ⬜ |
-| **Extension** | After core is stable | Natural-language business queries | ⬜ |
-
-*Update the status column (⬜ not started · 🟨 in progress · ✅ complete) as milestones are reached.*
-
 ---
 
 ## Contributing
